@@ -1,0 +1,20 @@
+# --- Visual Studio Solution & Project Build Outputs ---
+# Blocks the x64, x86, Debug, and Release folders at ANY depth
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+
+# --- Visual Studio Cache & User-Specific Files ---
+# Ignore the hidden (.vs) folder in the parent directory
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# --- Compiler Artifacts ---
+*.obj
+*.pdb
+*.exe
+*.dll
